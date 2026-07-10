@@ -28,10 +28,10 @@
         
         #drum {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
+            top: -100px;
+            left: -100px;
+            width: calc(100vw + 100px);
+            height: calc(100vh + 200px);
             background: repeating-linear-gradient(
                 to bottom,
                 black 0px,
@@ -54,6 +54,10 @@
         
         @media (orientation: landscape) {
             #drum {
+                top: -100px;
+                left: -100px;
+                width: calc(100vw + 200px);
+                height: calc(100vh + 100px);
                 background: repeating-linear-gradient(
                     to right,
                     black 0px,
